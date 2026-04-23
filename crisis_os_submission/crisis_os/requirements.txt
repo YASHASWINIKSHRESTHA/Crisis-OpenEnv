@@ -1,0 +1,14 @@
+# CrisisOS — Requirements
+# All packages available in Kaggle/Colab by default
+
+gradio>=4.0.0
+matplotlib>=3.5.0
+numpy>=1.21.0
+
+# Optional: for actual LLM fine-tuning (need GPU)
+# trl>=0.7.0
+# unsloth
+# transformers>=4.35.0
+# torch>=2.0.0
+# accelerate>=0.24.0
+# peft>=0.6.0

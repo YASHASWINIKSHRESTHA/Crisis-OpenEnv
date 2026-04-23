@@ -1,0 +1,32 @@
+# CrisisOS — TRL GRPO Requirements
+# For: train_trl_grpo.py (HuggingFace TRL training with Qwen2.5)
+#
+# ⚠️  IMPORTANT: This installs PyTorch CPU-only (~200MB).
+#     If you have a GPU and want GPU acceleration, replace the torch line with:
+#     torch>=2.0.0  (and let pip choose the CUDA version)
+#
+# Install: pip install -r requirements_trl.txt
+#
+# Time estimate:
+#   - First install: ~5-15 minutes (downloading PyTorch + model ~1GB)
+#   - Training:      ~20-40 minutes on CPU for 20 steps
+
+# PyTorch (CPU-only for Windows local machine)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.1.0+cpu
+
+# HuggingFace ecosystem
+transformers>=4.45.0
+datasets>=2.20.0
+accelerate>=0.30.0
+huggingface_hub>=0.23.0
+
+# TRL (Group Relative Policy Optimization)
+trl>=0.9.6
+
+# Qwen model support
+sentencepiece>=0.2.0
+tiktoken>=0.7.0
+
+# Gradio UI (already in requirements.txt, kept here for completeness)
+gradio>=4.0.0
